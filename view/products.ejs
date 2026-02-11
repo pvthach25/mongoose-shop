@@ -1,0 +1,14 @@
+<h1>Danh sách sản phẩm</h1>
+
+<a href="/cart">🛒 Giỏ hàng</a>
+
+<ul>
+<% products.forEach(p => { %>
+    <li>
+        <h3><%= p.name %></h3>
+        <p>Giá: <%= p.price %></p>
+        <a href="/products/<%= p._id %>">Xem chi tiết</a>
+        <a href="/add-to-cart/<%= p._id %>">Thêm vào giỏ</a>
+    </li>
+<% }) %>
+</ul>

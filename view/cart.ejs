@@ -1,0 +1,11 @@
+<h1>Giỏ hàng</h1>
+
+<a href="/products">Quay lại danh sách</a>
+
+<ul>
+<% cart.forEach(item => { %>
+    <li>
+        <%= item.name %> - <%= item.price %>
+    </li>
+<% }) %>
+</ul>
